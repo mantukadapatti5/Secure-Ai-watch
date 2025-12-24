@@ -1,0 +1,33 @@
+{
+  "name": "security-theft-detection-system",
+  "version": "1.0.0",
+  "description": "Web-based Security Theft Detection System with CCTV integration",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd frontend && npm install",
+    "init-db": "node backend/scripts/initDatabase.js"
+  },
+  "keywords": ["security", "theft-detection", "cctv", "opencv", "yolo"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1",
+    "twilio": "^4.19.0",
+    "socket.io": "^4.6.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "fs-extra": "^11.1.1",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
